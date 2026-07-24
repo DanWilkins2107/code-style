@@ -1,0 +1,20 @@
+{
+  "name": "code-style",
+  "description": "Code-style plugins for Claude Code: caveman-style responses and code-cutting process.",
+  "owner": {
+    "name": "Dan Wilkins",
+    "email": "danwilkins2003@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "code-style",
+      "source": "./",
+      "description": "Terse caveman-style responses + minimal code-cutting process.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan Wilkins",
+        "email": "danwilkins2003@gmail.com"
+      }
+    }
+  ]
+}

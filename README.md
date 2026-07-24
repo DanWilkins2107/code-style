@@ -7,13 +7,20 @@ Claude Code plugin. Two skills that shape how Claude writes and talks.
 
 ## Install
 
-Load for one session:
+From the marketplace (recommended):
+
+```
+/plugin marketplace add DanWilkins2107/code-style
+/plugin install code-style@code-style
+```
+
+Update later with `/plugin marketplace update code-style`.
+
+Or load for one session without installing:
 
 ```
 claude --plugin-dir /path/to/code-style
 ```
-
-Or drop it under `~/.claude/skills/` to auto-load as `code-style@skills-dir`.
 
 ## Layout
 
