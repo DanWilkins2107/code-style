@@ -9,8 +9,8 @@
     {
       "name": "code-style",
       "source": "./",
-      "description": "Terse caveman-style responses + minimal code-cutting process.",
-      "version": "0.1.0",
+      "description": "Cross-repo skills for code-style and response style.",
+      "version": "0.2.0",
       "author": {
         "name": "Dan Wilkins",
         "email": "danwilkins2003@gmail.com"
