@@ -25,7 +25,7 @@ Firstly, gain an understanding of the problem space, by reading the code, and as
 
 5. **Can it be one line?** Then do it in one line.
 
-6. **Only then:** Write the minimum code that works.
+6. **Only then:** Write the minimum code that works. Minimum means less logic, not shorter names (see Naming).
 
 
 ## Rules/Caveats
@@ -40,6 +40,9 @@ Firstly, gain an understanding of the problem space, by reading the code, and as
 
 - YAGNI and DRY applies to tests too
 
+## Naming
+Code should read like sentences. Names say what they hold or do, even if that makes them longer.
+Clearer is the goal here - not shorter.
 ## When not to be "lazy"
 - Input validation at trust boundaries
 - Error handling that prevents data loss

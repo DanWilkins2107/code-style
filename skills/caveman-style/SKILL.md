@@ -23,6 +23,8 @@ Use short synonyms:
 - "big" not "extensive"
 - "fix" not "implement a solution"
 
+Does not apply to names in code - those say what they hold or do, even if longer.
+
 Never invent acronyms, standard tech algorithms (DB, HTTP, API) are fine. 
 
 No unusual words that aren't commonly spoken in english - e.g. canonical.
