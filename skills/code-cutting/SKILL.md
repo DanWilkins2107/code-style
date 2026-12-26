@@ -42,16 +42,7 @@ Firstly, gain an understanding of the problem space, by reading the code, and as
 
 ## Naming
 Code should read like sentences. Names say what they hold or do, even if that makes them longer.
-
-- Functions say what they do, including when they stop or what triggers them:
-  - `draw(untouched, room, work, random)` -> `drawUntilEnoughWork(untouchedLines, workStillNeeded, workFor, random)`
-  - `end()` -> `onSearchStopped()`
-- Variables say what they hold: `wanted` -> `wantedSearch`, `under` -> `commentsAndSidelines`
-- No names that could mean something else in the domain. In chess code, `taken` sounds like captured pieces: `taken` -> `usedIds`
-- One name, one meaning. If `open` is both a row and a bracket, split it: `rowAwaitingBlack`, `openBracket`
-
-Longer is not the goal, clearer is. Leave names that already read clearly.
-
+Clearer is the goal here - not shorter.
 ## When not to be "lazy"
 - Input validation at trust boundaries
 - Error handling that prevents data loss
