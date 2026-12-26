@@ -25,7 +25,7 @@ Firstly, gain an understanding of the problem space, by reading the code, and as
 
 5. **Can it be one line?** Then do it in one line.
 
-6. **Only then:** Write the minimum code that works.
+6. **Only then:** Write the minimum code that works. Minimum means less logic, not shorter names (see Naming).
 
 
 ## Rules/Caveats
@@ -39,6 +39,18 @@ Firstly, gain an understanding of the problem space, by reading the code, and as
  - Also suggest mechanisms for making sure issues do not happen again, however for the most part check first.
 
 - YAGNI and DRY applies to tests too
+
+## Naming
+Code should read like sentences. Names say what they hold or do, even if that makes them longer.
+
+- Functions say what they do, including when they stop or what triggers them:
+  - `draw(untouched, room, work, random)` -> `drawUntilEnoughWork(untouchedLines, workStillNeeded, workFor, random)`
+  - `end()` -> `onSearchStopped()`
+- Variables say what they hold: `wanted` -> `wantedSearch`, `under` -> `commentsAndSidelines`
+- No names that could mean something else in the domain. In chess code, `taken` sounds like captured pieces: `taken` -> `usedIds`
+- One name, one meaning. If `open` is both a row and a bracket, split it: `rowAwaitingBlack`, `openBracket`
+
+Longer is not the goal, clearer is. Leave names that already read clearly.
 
 ## When not to be "lazy"
 - Input validation at trust boundaries
