@@ -1,7 +1,7 @@
 {
   "name": "code-style",
   "description": "Terse caveman-style responses + lazy/minimal code-cutting process.",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "author": {
     "name": "Dan Wilkins",
     "email": "danwilkins2003@gmail.com"
