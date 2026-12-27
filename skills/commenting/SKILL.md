@@ -8,9 +8,7 @@ Default to no comment. Code should say what it does through its names and struct
 
 ## Rename, don't explain
 A comment explaining what a name means is a sign to change the name instead.
-
-
-A longer name is fine, see Naming in `code-cutting`.
+A comment to explain what a function does suggests that the function isn't written well enough
 
 ## Don't write
 - Comments on top of functions, hooks, components or helpers. If one seems needed, fix the name or split the function.
