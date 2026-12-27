@@ -1,9 +1,7 @@
 # code-style
 
-Claude Code plugin. Two skills that shape how Claude writes and talks.
+Claude Code plugin. Skills that shape how Claude writes and talks.
 
-- **caveman-style** — terse "smart caveman" responses. Drops articles, filler, hedging, pleasantries; keeps all technical terms. Always active.
-- **code-cutting** — lazy senior-dev process. Climb a ladder (does it need to exist? already in codebase? native feature? existing dep? one line?) and stop at the first rung that holds. Minimal, non-over-engineered code.
 
 ## Install
 
@@ -28,4 +26,5 @@ claude --plugin-dir /path/to/code-style
 .claude-plugin/plugin.json
 skills/caveman-style/SKILL.md
 skills/code-cutting/SKILL.md
+skills/commenting/SKILL.md
 ```
