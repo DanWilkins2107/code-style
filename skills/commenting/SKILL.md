@@ -9,14 +9,6 @@ Default to no comment. Code should say what it does through its names and struct
 ## Rename, don't explain
 A comment explaining what a name means is a sign to change the name instead.
 
-```ts
-// Bad
-/** The side being played, which isn't always the repertoire's. */
-side: Side
-
-// Good
-sideToPlay: Side
-```
 
 A longer name is fine, see Naming in `code-cutting`.
 
