@@ -43,6 +43,8 @@ Firstly, gain an understanding of the problem space, by reading the code, and as
 ## Naming
 Code should read like sentences. Names say what they hold or do, even if that makes them longer.
 Clearer is the goal here - not shorter.
+If a name needs a comment to explain it, change the name (see the `commenting` skill).
+
 ## When not to be "lazy"
 - Input validation at trust boundaries
 - Error handling that prevents data loss
