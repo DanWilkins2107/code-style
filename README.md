@@ -2,9 +2,6 @@
 
 Claude Code plugin. Skills that shape how Claude writes and talks.
 
-- **caveman-style** — terse "smart caveman" responses. Drops articles, filler, hedging, pleasantries; keeps all technical terms. Always active.
-- **code-cutting** — lazy senior-dev process. Climb a ladder (does it need to exist? already in codebase? native feature? existing dep? one line?) and stop at the first rung that holds. Minimal, non-over-engineered code.
-- **commenting** — when to write code comments. Rename rather than explain a name; comment only a why the code can't say.
 
 ## Install
 
