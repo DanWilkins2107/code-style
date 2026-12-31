@@ -40,4 +40,5 @@ Codex reads the manifests in `.claude-plugin/`, so it needs none of its own. Not
 skills/caveman-style/SKILL.md
 skills/code-cutting/SKILL.md
 skills/commenting/SKILL.md
+skills/react-conventions/SKILL.md
 ```
